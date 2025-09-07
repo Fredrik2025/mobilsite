@@ -1,0 +1,38 @@
+body {
+  background-color: rgb(246, 247, 239);
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url(../Fonts/Roboto-Bold.woof2);
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../Fonts/RobotoMono-Regular.woff2);
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Roboto";
+  font-weight: bold;
+  color: rgb(50, 50, 50);
+}
+
+paragraph,
+p,
+li,
+a,
+dd {
+  font-family: RobotoMono-Regular, monospace;
+  font-weight: regular;
+  color: rgb(50, 50, 50);
+}
+
+footer {
+  font-family: RobotoMono-Regular, monospace;
+  font-weight: regular;
+  color: rgb(50, 50, 50);
+}
